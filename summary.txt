@@ -1,0 +1,8 @@
+commit:    0fae129623e4566c73a9f47a267aa55d8531cd86
+ref:       refs/heads/main
+run:       47347883023 (attempt 1)
+finished:  2026-12-04T13:52:49Z
+
+flutter:   failure
+database:  failure
+functions: failure
